@@ -32,7 +32,7 @@ function App() {
 
   return (
     <ThemeProvider>
-      <div className="relative min-h-screen bg-zinc-950 text-zinc-100 dark:bg-zinc-950 dark:text-zinc-100 light:bg-zinc-50 light:text-zinc-900 transition-colors duration-300">
+      <div className="relative min-h-screen bg-zinc-950 text-zinc-100 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-300">
         {/* Skip to content - accessibility */}
         <a
           href="#about"

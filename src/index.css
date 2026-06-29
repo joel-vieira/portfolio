@@ -4,10 +4,8 @@
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --font-sans: "Outfit", system-ui, sans-serif;
   --color-accent: #10b981;
-  --color-accent-light: #34d399;
   --color-accent-dim: #065f46;
   --color-surface: #18181b;
-  --color-surface-light: #27272a;
 }
 
 /* Base styles */

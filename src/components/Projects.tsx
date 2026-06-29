@@ -30,10 +30,10 @@ export default function Projects() {
           <span className="font-mono text-accent text-sm tracking-wider uppercase">
             // Projects
           </span>
-          <h2 className="font-mono text-3xl sm:text-4xl font-bold mt-2 text-zinc-100 light:text-zinc-900 text-wrap-balance">
+          <h2 className="font-mono text-3xl sm:text-4xl font-bold mt-2 text-zinc-100 text-wrap-balance">
             Selected work
           </h2>
-          <p className="text-zinc-400 light:text-zinc-600 mt-3 max-w-xl">
+          <p className="text-zinc-400 mt-3 max-w-xl">
             A few examples of projects I worked on, in collaboration with my former colleagues at Libéo.
           </p>
         </div>
@@ -44,7 +44,7 @@ export default function Projects() {
               key={project.title}
               href={project.link}
               target="_blank"
-              className="fade-up group card-glow rounded-xl p-6 sm:p-8 block light:bg-white light:border-zinc-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
+              className="fade-up group card-glow rounded-xl p-6 sm:p-8 block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
             >
               <div className="flex items-start justify-between gap-4">
                 <div className="flex-1 min-w-0">
@@ -52,18 +52,18 @@ export default function Projects() {
                     <span className="font-mono text-xs text-zinc-600 tabular-nums">
                       0{i + 1}
                     </span>
-                    <h3 className="font-mono text-xl font-bold text-zinc-100 light:text-zinc-900 group-hover:text-accent transition-colors truncate">
+                    <h3 className="font-mono text-xl font-bold text-zinc-100 group-hover:text-accent transition-colors truncate">
                       {project.title}
                     </h3>
                   </div>
-                  <p className="text-zinc-400 light:text-zinc-600 leading-relaxed mb-4 max-w-2xl">
+                  <p className="text-zinc-400 leading-relaxed mb-4 max-w-2xl">
                     {project.description}
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-800/80 light:bg-zinc-100 text-zinc-400 light:text-zinc-600 border border-zinc-700/50 light:border-zinc-200"
+                        className="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-800/80 text-zinc-400 border border-zinc-700/50"
                       >
                         {tag}
                       </span>

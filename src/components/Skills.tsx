@@ -27,13 +27,13 @@ const categories = [...new Set(skills.map((s) => s.category))]
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 sm:py-32 px-6 bg-surface/50 light:bg-zinc-100/50">
+    <section id="skills" className="py-24 sm:py-32 px-6 bg-surface/50">
       <div className="max-w-4xl mx-auto">
         <div className="fade-up mb-12">
           <span className="font-mono text-accent text-sm tracking-wider uppercase">
             // Tech Stack
           </span>
-          <h2 className="font-mono text-3xl sm:text-4xl font-bold mt-2 text-zinc-100 light:text-zinc-900 text-wrap-balance">
+          <h2 className="font-mono text-3xl sm:text-4xl font-bold mt-2 text-zinc-100 text-wrap-balance">
             Tools &amp; technologies
           </h2>
         </div>
@@ -50,16 +50,16 @@ export default function Skills() {
                   .map((skill) => (
                     <div
                       key={skill.name}
-                      className="fade-up card-glow rounded-lg p-4 flex items-center gap-4 light:bg-white light:border-zinc-200"
+                      className="fade-up card-glow rounded-lg p-4 flex items-center gap-4"
                     >
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center justify-between mb-2">
-                          <span className="font-medium text-zinc-200 light:text-zinc-800 text-sm">
+                          <span className="font-medium text-zinc-200 text-sm">
                             {skill.name}
                           </span>
                         </div>
                         <div
-                          className="h-1.5 bg-zinc-800 light:bg-zinc-200 rounded-full overflow-hidden"
+                          className="h-1.5 bg-zinc-800 rounded-full overflow-hidden"
                           role="progressbar"
                           aria-valuenow={skill.level}
                           aria-valuemin={0}

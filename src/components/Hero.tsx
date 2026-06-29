@@ -8,7 +8,7 @@ export default function Hero() {
     >
       {/* Background grid */}
       <div
-        className="absolute inset-0 opacity-[0.04] light:opacity-[0.06]"
+        className="absolute inset-0 opacity-[0.04]"
         aria-hidden="true"
         style={{
           backgroundImage:
@@ -19,7 +19,7 @@ export default function Hero() {
 
       {/* Radial glow */}
       <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full opacity-20 light:opacity-10"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full opacity-20"
         aria-hidden="true"
         style={{
           background:
@@ -30,7 +30,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-4xl mx-auto text-center">
         {/* Profile image */}
         <div className="fade-up mb-8 inline-block">
-          <div className="relative w-36 h-36 mx-auto rounded-full overflow-hidden ring-2 ring-accent/30 ring-offset-4 ring-offset-zinc-950 light:ring-offset-zinc-50">
+          <div className="relative w-36 h-36 mx-auto rounded-full overflow-hidden ring-2 ring-accent/30 ring-offset-4 ring-offset-zinc-950">
             <img
               src={profileImg}
               alt="Joel Vieira"
@@ -51,12 +51,12 @@ export default function Hero() {
 
         {/* Name */}
         <h1 className="fade-up font-mono text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-4 text-wrap-balance">
-          <span className="text-zinc-100 light:text-zinc-900">Joel</span>{' '}
+          <span className="text-zinc-100">Joel</span>{' '}
           <span className="text-accent">Vieira</span>
         </h1>
 
         {/* Title */}
-        <p className="fade-up font-sans text-xl sm:text-2xl text-zinc-400 light:text-zinc-600 font-light mb-8">
+        <p className="fade-up font-sans text-xl sm:text-2xl text-zinc-400 font-light mb-8">
           Web Developer
         </p>
 
@@ -80,7 +80,7 @@ export default function Hero() {
           </a>
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 px-6 py-3 border border-zinc-700 light:border-zinc-300 text-zinc-300 light:text-zinc-700 rounded-lg hover:border-accent/50 hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-zinc-700 text-zinc-300 rounded-lg hover:border-accent/50 hover:text-accent transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
           >
             Get in Touch
           </a>

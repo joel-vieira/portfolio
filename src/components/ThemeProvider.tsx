@@ -20,8 +20,8 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window === 'undefined') return 'dark'
     const stored = localStorage.getItem('portfolio-theme')
-    if (stored === 'light' || stored === 'dark') return stored
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+    if (stored === 'light' || stored === 'dark') return 'dark'
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'dark' : 'dark'
   })
 
   useEffect(() => {
